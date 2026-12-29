@@ -1,0 +1,11 @@
+# Isolate the installable addon when downloaded via Godot Asset Library (git archive)
+.gitignore export-ignore
+.gitattributes export-ignore
+docs/ export-ignore
+assets/ export-ignore
+main.gd export-ignore
+main.gd.uid export-ignore
+main.tscn export-ignore
+project.godot export-ignore
+icon.svg export-ignore
+icon.svg.import export-ignore

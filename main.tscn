@@ -1,0 +1,107 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://addons/dos_crt_terminal/crt_overlay.tscn" id="2_crt"]
+[ext_resource type="Script" path="res://addons/dos_crt_terminal/pc_speaker.gd" id="3_speaker"]
+[ext_resource type="PackedScene" path="res://addons/dos_crt_terminal/dos_terminal_panel.tscn" id="4_term"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.008, 0.027, 0.012, 1)
+
+[node name="OutputText" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = -360.0
+offset_bottom = -52.0
+grow_horizontal = 2
+grow_vertical = 2
+bbcode_enabled = true
+scroll_active = false
+scroll_following = false
+shortcut_keys_enabled = false
+deselect_on_focus_loss_enabled = false
+focus_mode = 0
+
+[node name="TerminalPanel" parent="." instance=ExtResource("4_term")]
+visible = false
+layout_mode = 1
+offset_left = 40.0
+offset_top = 20.0
+offset_right = -360.0
+offset_bottom = -52.0
+active = false
+
+[node name="SideTitle" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -336.0
+offset_top = 34.0
+offset_right = -40.0
+offset_bottom = 60.0
+grow_horizontal = 0
+mouse_filter = 2
+text = "SYS MONITOR // 系统进程"
+horizontal_alignment = 2
+
+[node name="SideLog" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -336.0
+offset_top = 66.0
+offset_right = -40.0
+offset_bottom = -64.0
+grow_horizontal = 0
+grow_vertical = 2
+bbcode_enabled = true
+autowrap_mode = 0
+scroll_active = false
+scroll_following = false
+shortcut_keys_enabled = false
+deselect_on_focus_loss_enabled = false
+focus_mode = 0
+mouse_filter = 2
+
+[node name="Footer" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -46.0
+offset_right = -40.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+text = "↑↓/WS SELECT · ←→/AD TUNE · ENTER OK · T THEME · G GLITCH · ESC BACK"
+
+[node name="PCSpeaker" type="Node" parent="."]
+script = ExtResource("3_speaker")
+
+[node name="CRTOverlay" parent="." instance=ExtResource("2_crt")]

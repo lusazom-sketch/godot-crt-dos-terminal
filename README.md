@@ -79,5 +79,9 @@ $PCSpeaker.play_confirm()
 
 ## License & Credits
 
+- **Directed & designed by**: **Matta** (`lusazom-sketch` / `MatteaLusazo`)
+- **AI collaboration**:
+  - Original CRT shader & DOS prototype co-built with **DeepSeek V4.1 Flash** (via Hermes)
+  - Plugin packaging, `DOSShell` puzzle, 3-language i18n & demo GIF built with **Gemini (Antigravity)**
 - **Code & Shaders**: [MIT License](LICENSE)
 - **Bundled Font**: `Fusion Pixel 12px Monospaced (zh_hans)` — **SIL Open Font License 1.1** (`assets/fonts/OFL-FusionPixel.txt`).
